@@ -1,0 +1,242 @@
+﻿[
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "╒єфш ўхЁэюую ЎтхЄр ё ьюэюуЁрььрьш adidas",
+    "description": "╠ уър  Єърэ№ фы  ётшЄ°юЄют.╤Єшы№ ш ъюьЇюЁЄ - ¤Єю юсЁрч цшчэш.",
+    "price": "6090.00",
+    "quantity": 10,
+    "image": "products_images/RTLACY605801_21612800_1_v1_2x.webp",
+    "category": 1
+  }
+},
+{
+  "model": "products.product",
+  "pk": 2,
+  "fields": {
+    "name": "╘єЄсюыър лUrban Line╗",
+    "description": "╙эштхЁёры№эр  їыюяъютр  ЇєЄсюыър ётюсюфэюую ъЁю . ╧юфїюфшЄ фы  яютёхфэхтэюую юсЁрчр.",
+    "price": "1990.00",
+    "quantity": 30,
+    "image": "products_images/ЇєЄсюыър_єЁсрэ.jfif",
+    "category": 1
+  }
+},
+{
+  "model": "products.product",
+  "pk": 3,
+  "fields": {
+    "name": "╒єфш лMidnight╗",
+    "description": "╥╕яыюх їєфш ё ъря■°юэюь, ь уъшщ Їышё тэєЄЁш, ьшэшьрышёЄшўэ√щ фшчрщэ.",
+    "price": "4590.00",
+    "quantity": 20,
+    "image": "products_images/їєфш_ьь.jfif",
+    "category": 1
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "─цшэё√ лClassic Blue╗",
+    "description": "╧Ё ь√х фцшэё√ ъырёёшўхёъюую ъЁю  шч яыюЄэюую фхэшьр.",
+    "price": "3990.00",
+    "quantity": 6,
+    "image": "products_images/фцшэё√.jfif",
+    "category": 1
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "╩Ёюёёютъш лStreet Run╗",
+    "description": "╦╕уъшх ъЁюёёютъш фы  уюЁюфр ш яЁюуєыюъ.",
+    "price": "5990.00",
+    "quantity": 10,
+    "image": "products_images/эрщъш.jfif",
+    "category": 2
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "╩хф√ лDaily╗",
+    "description": "╩ырёёшўхёъшх ъхф√ шч ЄхъёЄшы , яюфїюф Є яюф ы■сющ юсЁрч.",
+    "price": "3490.00",
+    "quantity": 10,
+    "image": "products_images/юсєт№_2.jfif",
+    "category": 2
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "┴юЄшэъш лNord╗",
+    "description": "╙Єхяы╕ээ√х сюЄшэъш фы  їюыюфэющ яюуюф√.",
+    "price": "8990.00",
+    "quantity": 34,
+    "image": "products_images/юсєт№_3.jfif",
+    "category": 2
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "╤рэфрышш лAir Walk╗",
+    "description": "╙фюсэ√х ыхЄэшх ёрэфрышш ё рэрЄюьшўхёъющ ёЄхы№ъющ.",
+    "price": "2990.00",
+    "quantity": 45,
+    "image": "products_images/ёрэфры_4.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "╨єср°ър лNeo Style╗",
+    "description": "╤ютЁхьхээр  Ёєср°ър ё єъюЁюўхээ√ь тюЁюЄюь.",
+    "price": "3290.00",
+    "quantity": 10,
+    "image": "products_images/Ёєср°ър.jfif",
+    "category": 4
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "┴Ё■ъш лFlex╗",
+    "description": "▌ырёЄшўэ√х сЁ■ъш фы  ъюьЇюЁЄр т Єхўхэшх фэ .",
+    "price": "4290.00",
+    "quantity": 12,
+    "image": "products_images/сЁ■ъш.jfif",
+    "category": 4
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "╦юэуёышт лSoft Touch╗",
+    "description": "╠ уъшщ ыюэуёышт шч яЁхьшры№эюую їыюяър.",
+    "price": "2490.00",
+    "quantity": 2,
+    "image": "products_images/i_8.webp",
+    "category": 4
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "╞шыхЄ лUrban Warm╗",
+    "description": "╤Є╕урэ√щ цшыхЄ фы  ьхцёхчюэ№ .",
+    "price": "5490.00",
+    "quantity": 56,
+    "image": "products_images/jBLWBDvp5nraaE2M.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "╧юфрЁюўэ√щ эрсюЁ лComfort╗",
+    "description": "╧ыхф ш рЁюьрЄшўхёър  ётхўр т ъюЁюсъх.",
+    "price": "2990.00",
+    "quantity": 5,
+    "image": "products_images/1666185512_20915004.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "name": "╥хЁьюъЁєцър лHot&Cold╗",
+    "description": "─хЁцшЄ Єхяыю фю 6 ўрёют.",
+    "price": "1790.00",
+    "quantity": 23,
+    "image": "products_images/1600.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "name": "╩юцрэ√щ сыюъэюЄ лIdea╗",
+    "description": "╤Єшы№э√щ сыюъэюЄ фы  чряшёхщ ш шфхщ.",
+    "price": "1490.00",
+    "quantity": 15,
+    "image": "products_images/7132912478.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "name": "└ЁюьрфшЇЇєчюЁ лHome╗",
+    "description": "═ряюыэ хЄ фюь ь уъшь рЁюьрЄюь.",
+    "price": "2290.00",
+    "quantity": 6,
+    "image": "products_images/1720297694-aromadiffuzor-hygge-tsitrus-yuzu-50-ml-2.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "name": "╨■ъчръ лCity Pack╗",
+    "description": "┬ьхёЄшЄхы№э√щ Ё■ъчръ фы  уюЁюфр ш ЁрсюЄ√.",
+    "price": "4990.00",
+    "quantity": 10,
+    "image": "products_images/orig.webp",
+    "category": 3
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "name": "┴хщёсюыър лBase╗",
+    "description": "╩ырёёшўхёър  схщёсюыър ё ЁхуєышЁєхьющ чрёЄ╕цъющ.",
+    "price": "1290.00",
+    "quantity": 23,
+    "image": "products_images/i_9.webp",
+    "category": 3
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "name": "╨хьхэ№ лLeather╗",
+    "description": "╨хьхэ№ шч эрЄєЁры№эющ ъюцш.",
+    "price": "2490.00",
+    "quantity": 10,
+    "image": "products_images/s-l1600.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "name": "╤юыэЎхчр∙шЄэ√х юўъш лSunny╗",
+    "description": "╬ўъш ё UV-чр∙шЄющ ш ёЄшы№эющ юяЁртющ.",
+    "price": "3290.00",
+    "quantity": 45,
+    "image": "products_images/i_10.webp",
+    "category": 3
+  }
+}
+]

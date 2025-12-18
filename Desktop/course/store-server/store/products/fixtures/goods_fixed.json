@@ -1,0 +1,74 @@
+[
+  {
+    "model": "products.productcategory",
+    "pk": 1,
+    "fields": {
+      "name": "Одежда",
+      "description": "Одежда для всей семьи"
+    }
+  },
+  {
+    "model": "products.productcategory",
+    "pk": 2,
+    "fields": {
+      "name": "Обувь",
+      "description": "Разная обувь"
+    }
+  },
+  {
+    "model": "products.productcategory",
+    "pk": 3,
+    "fields": {
+      "name": "Аксессуары",
+      "description": "Шапки, шарфы и т.д."
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 1,
+    "fields": {
+      "name": "Футболка",
+      "description": "Белая футболка",
+      "price": "1000.00",
+      "quantity": 10,
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 2,
+    "fields": {
+      "name": "Джинсы",
+      "description": "Синие джинсы",
+      "price": "3000.00",
+      "quantity": 5,
+      "image": "",
+      "category": 1
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 3,
+    "fields": {
+      "name": "Кроссовки",
+      "description": "Спортивные кроссовки",
+      "price": "5000.00",
+      "quantity": 3,
+      "image": "",
+      "category": 2
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 4,
+    "fields": {
+      "name": "Шапка",
+      "description": "Теплая шапка",
+      "price": "500.00",
+      "quantity": 20,
+      "image": "",
+      "category": 3
+    }
+  }
+]
